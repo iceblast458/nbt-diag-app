@@ -1,0 +1,21 @@
+# Binaires et objets compiles
+*.o
+*.a
+*.so
+*.exe
+hsfz_dtc_scan
+hsfz_dtc_scan_g
+*.pdb
+
+# Sorties de scan / journaux
+*.log
+*.json
+*.txt
+!README.md
+
+# Editeurs / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
